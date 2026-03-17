@@ -1,0 +1,35 @@
+{
+  "skill_name": "java-package-convention",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "基础包：com.simonking，项目名：boot-skills，生成完整的包结构",
+      "expected_output": "应包含com.simonking.boot.skills开头的所有包路径，包含constant, enums, dto, model, service, service.impl, util, controller, config, exception, mq, interceptor, filter, vo, mapper等包",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "基础包：com.simonking，项目名：user-center，类有UserController、UserService、UserVO，分别求出各自的完整包路径",
+      "expected_output": "UserController->com.simonking.user.center.controller.UserController\nUserService->com.simonking.user.center.service.UserService\nUserVO->com.simonking.user.center.vo.UserVO",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "基础包：com.simonking，项目名：boot-boot，类UserService，求完整包路径（需要去重）",
+      "expected_output": "com.simonking.boot.service.UserService（boot.boot去重后为boot）",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "基础包：com.simonking，项目名：enum-test，类StatusEnum，求完整包路径（enum是关键字需要用enums）",
+      "expected_output": "com.simonking.enum.test.enums.StatusEnum",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "当前工作目录为E:\\\\JAVA_WORKSPACE\\\\open-code\\\\create-skills，基础包：com.simonking（不提供项目名，自动获取当前目录名）",
+      "expected_output": "项目名: create-skills (自动获取当前目录名)\n基础包路径: com.simonking.create.skills",
+      "files": []
+    }
+  ]
+}
